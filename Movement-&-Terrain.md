@@ -1,9 +1,14 @@
 
 ## Movement
-1. **Movement Allowance**. Each ground unit has a specific number of
+
+
+
+1. **Movement Allowance**. <img align="right" alt="Big Bopper" src="https://github.com/jimu/pbem001/blob/880b0cb36fdfb33c3ac89d9907c96b571b9f9641/Media/units/w_BB.gif">Each ground unit has a specific number of
 movement points (MPs), shown in the upper right-hand corner of its counter. A Big
 Bopper `BB`, for instance, has 3 MPs. It costs a certain number of MPs for each ground
 unit to enter a hex, as described below.
+
+
 
 2. **Terrain Effects**. Ground unit movement is affected by the terrain shown
 on the board. It costs all ground units 1 MP to enter a plain hex. It costs all ground
