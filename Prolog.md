@@ -1,0 +1,15 @@
+The appearance of the BOPPERS was prompted by economic factors and the types of coincidences that only occur in real life or in a bad science fiction novel. The major military powers in the later 21st century centered their strategies around the large cybertanks. While the third world powers also wanted cybertanks, but the price tag was too high. Imagine Ecuador buying a Nimitz class carrier.
+
+But where there is a demand for a product, soon there is someone to satisfy that demand. The someone was Ocnor, an American manufacturing firm that was absorbed by a Japanese company which was later controlled by a group of Arab oil sheiks.
+
+The BOPPERs sold like the proverbial hotcakes. Their popularity was due in part to their cost. They were VERY cheap. They were also easy to maintain, and didn't require a high technology to support them. Of course, the BOPPERS were much smaller than the cybertanks; they were extremely easy to destroy, and their programming was quite limited. However, the narrow programming of the BOPPERs made them very attractive to certain buyers. BOPPERs were easily purchased by every military dictatorship in the world, since it was impossible for them to revolt or stage coups, the way so-called loyal troops were prone to do. In these countries, the BOPPERs were used primarily to keep the civilian populace in line so the El Presidente-Generalissimo-Dadas could concentrate on increasing their Swiss bank accounts.
+
+Although the BOPPERs were built at automated factories, they were not true robots. They could not act in a completely independent manner (although they were know to behave irrationally at times), and would usually just follow the dictates of their programming. Also, the BOPPERs were partially controlled by a central brain unit, usually located at the factory or at the headquarters of the local dictator. Despite their programming and the control of the central brain unit, the BOPPERs did have a certain amount of free will – as much as the average automaton.
+
+However, the biological warfare of the late 21st century, during the Paneuropean-Combine War, did away with most of the people in the world, and, free will or not, the BOPPERs were on their own.
+
+Surprisingly, they did quite well. Due to their low technological needs they could live off the land, especially if the land had a few used car lots on it, and they had a high propensity for scavenging; they always got the best bargains at garage sales. Also the central brains were equipped with heuristic epistemological programming, which allowed the BOPPERs to learn through experience. Experience was important, since their average IQ was only slightly higher than that of most kitchen appliances. Despite their limited intellect, the BOPPERs developed a cybernetic equivalent of territoriality. This led to conflicts between neighboring factories, escalating to full wars.
+
+These wars established the BOPPERs as the rulers of the battlefields in the 22nd century. Actually they ruled the battlefield simply because they were the only things stupid enough to be on it ...
+
+BOPPERs? Oh yeah. Battlefield Oriented Pre-Programmed Eradicator Robots
